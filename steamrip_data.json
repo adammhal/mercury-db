@@ -1,6 +1,6 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-11-27T21:13:51+00:00",
+  "last_updated": "2026-11-29T20:29:43+00:00",
   "games": [
     {
       "title": "Arctic Drive Free Download (v0.23.2)",
@@ -39,14 +39,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Dungeonbound Free Download (v1.0.19)",
+      "title": "Dungeonbound Free Download (v1.0.21)",
       "size": "282 MB",
-      "uploadDate": "2026-11-26T22:21:03+00:00",
-      "url": "https://megadb.net/2afe110bb9a566b6",
+      "uploadDate": "2026-11-29T19:43:02+00:00",
+      "url": "https://gofile.io/d/ScsYbq88",
       "uris": [
-        "https://megadb.net/2afe110bb9a566b6"
+        "https://gofile.io/d/ScsYbq88",
+        "https://megadb.net/c33ac84edd3a0019"
       ],
-      "version": "v1.0.19",
+      "version": "v1.0.21",
       "provider": "SteamRIP"
     },
     {
@@ -13268,14 +13269,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Hotel Architect Free Download (v1.0.2)",
-      "size": "1.2 GB",
-      "uploadDate": "2026-07-14T12:20:24+00:00",
-      "url": "https://bzzhr.to/4rcgzgbk2pbw",
+      "title": "Hotel Architect Free Download (v1.1.0.15)",
+      "size": "1.1 GB",
+      "uploadDate": "2026-11-29T19:08:31+00:00",
+      "url": "https://gofile.io/d/roIo75Is",
       "uris": [
-        "https://bzzhr.to/4rcgzgbk2pbw"
+        "https://gofile.io/d/roIo75Is",
+        "https://megadb.net/124bdbd9f382b87f"
       ],
-      "version": "v1.0.2",
+      "version": "v1.1.0.15",
       "provider": "SteamRIP"
     },
     {
@@ -14255,15 +14257,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "ALL WILL FALL Free Download (v1.3.3)",
-      "size": "2.2 GB",
-      "uploadDate": "2026-08-14T22:26:58+00:00",
-      "url": "https://gofile.io/d/kYyL8L8N",
+      "title": "ALL WILL FALL Free Download (v1.5.5f2)",
+      "size": "1.8 GB",
+      "uploadDate": "2026-11-29T19:17:02+00:00",
+      "url": "https://gofile.io/d/ena8fcGC",
       "uris": [
-        "https://gofile.io/d/kYyL8L8N",
-        "https://megadb.net/3c117a5e4978dab5"
+        "https://gofile.io/d/ena8fcGC",
+        "https://megadb.net/c80be980fb2af18d"
       ],
-      "version": "v1.3.3",
+      "version": "v1.5.5f2",
       "provider": "SteamRIP"
     },
     {
