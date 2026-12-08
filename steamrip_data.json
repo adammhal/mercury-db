@@ -1,7 +1,107 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-06T07:27:29+00:00",
+  "last_updated": "2026-12-08T01:58:13+00:00",
   "games": [
+    {
+      "title": "Chief? About That File… Free Download",
+      "size": "2 GB",
+      "uploadDate": "2026-12-07T15:47:39+00:00",
+      "url": "https://bzzhr.to/h1w6he393gox",
+      "uris": [
+        "https://bzzhr.to/h1w6he393gox"
+      ],
+      "version": "Build 27177631",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Hadean Tactics Free Download",
+      "size": "1022.2 MB",
+      "uploadDate": "2026-12-07T15:44:03+00:00",
+      "url": "https://bzzhr.to/k6jk6xzx1y5h",
+      "uris": [
+        "https://bzzhr.to/k6jk6xzx1y5h"
+      ],
+      "version": "Build 27161783",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Card Cultivation Free Download",
+      "size": "1.5 GB",
+      "uploadDate": "2026-12-07T15:41:27+00:00",
+      "url": "https://bzzhr.to/tjjsm5te6xtd",
+      "uris": [
+        "https://bzzhr.to/tjjsm5te6xtd"
+      ],
+      "version": "Unknown",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Rogoz Fishing Free Download",
+      "size": "667.6 MB",
+      "uploadDate": "2026-12-07T15:38:16+00:00",
+      "url": "https://bzzhr.to/n09dpfzmgbu9",
+      "uris": [
+        "https://bzzhr.to/n09dpfzmgbu9"
+      ],
+      "version": "Build 27185777",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Len’s Island Free Download",
+      "size": "2.8 GB",
+      "uploadDate": "2026-12-07T15:36:00+00:00",
+      "url": "https://bzzhr.to/xox52rulvn08",
+      "uris": [
+        "https://bzzhr.to/xox52rulvn08"
+      ],
+      "version": "Build 27158179",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "The Regreening Free Download",
+      "size": "702.9 MB",
+      "uploadDate": "2026-12-07T15:31:01+00:00",
+      "url": "https://bzzhr.to/kclcakcoo58q",
+      "uris": [
+        "https://bzzhr.to/kclcakcoo58q"
+      ],
+      "version": "Build 27156333",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Lost Bitcoin Free Download",
+      "size": "406.7 MB",
+      "uploadDate": "2026-12-07T14:59:42+00:00",
+      "url": "https://bzzhr.to/ggnsky1xcjdf",
+      "uris": [
+        "https://bzzhr.to/ggnsky1xcjdf"
+      ],
+      "version": "Build 27190244",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Attack on Titan 3 Free Download",
+      "size": "93.6 GB",
+      "uploadDate": "2026-12-07T12:36:17+00:00",
+      "url": "https://bzzhr.to/o1ue3g72hgx8",
+      "uris": [
+        "https://bzzhr.to/o1ue3g72hgx8"
+      ],
+      "version": "Build 26917873",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Worst Class Ever Free Download (v1.2.2 + Multiplayer)",
+      "size": "962 MB",
+      "uploadDate": "2026-12-07T12:32:17+00:00",
+      "url": "https://gofile.io/d/jpVx2RqL",
+      "uris": [
+        "https://gofile.io/d/jpVx2RqL",
+        "https://megadb.net/64e24d92dc4ae159"
+      ],
+      "version": "v1.2.2",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Autobahn Police Simulator 4 Free Download",
       "size": "32.8 GB",
@@ -117,7 +217,7 @@
     {
       "title": "Car Flipper Free Download (Build 27099800 + Co-op)",
       "size": "12.1 GB",
-      "uploadDate": "2026-12-05T18:03:01+00:00",
+      "uploadDate": "2026-12-08T01:21:34+00:00",
       "url": "https://gofile.io/d/N2cRBeuZ",
       "uris": [
         "https://gofile.io/d/N2cRBeuZ",
@@ -12642,14 +12742,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Tabletop Tavern Free Download",
-      "size": "5.8 GB",
-      "uploadDate": "2026-06-16T17:17:37+00:00",
-      "url": "https://bzzhr.to/txyq66pem3sb",
+      "title": "Tabletop Tavern Free Download (v1.12.6)",
+      "size": "1.4 GB",
+      "uploadDate": "2026-12-07T13:10:20+00:00",
+      "url": "https://megadb.net/64e24d92dc4ae159",
       "uris": [
-        "https://bzzhr.to/txyq66pem3sb"
+        "https://megadb.net/64e24d92dc4ae159"
       ],
-      "version": "Build 23722570",
+      "version": "v1.12.6",
       "provider": "SteamRIP"
     },
     {
@@ -13720,15 +13820,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Subnautica 2 Free Download (v0.2.0.0 + Co-op)",
-      "size": "14.9 GB",
-      "uploadDate": "2026-12-03T12:02:59+00:00",
-      "url": "https://gofile.io/d/Zla72HiW",
+      "title": "Subnautica 2 Free Download (Build 26960618 + Co-op)",
+      "size": "14.7 GB",
+      "uploadDate": "2026-12-07T14:46:55+00:00",
+      "url": "https://bzzhr.to/itkamuopbto4",
       "uris": [
-        "https://gofile.io/d/Zla72HiW",
-        "https://bzzhr.to/b4rp21gd1msd"
+        "https://bzzhr.to/itkamuopbto4"
       ],
-      "version": "v0.2.0.0",
+      "version": "Build 26960618",
       "provider": "SteamRIP"
     },
     {
@@ -19241,13 +19340,13 @@
     {
       "title": "Assetto Corsa Rally Free Download (v0.5.1)",
       "size": "20.4 GB",
-      "uploadDate": "2026-07-19T18:48:30+00:00",
-      "url": "https://bzzhr.to/r438os8pj09b",
+      "uploadDate": "2026-12-07T15:28:37+00:00",
+      "url": "https://gofile.io/d/l0ZUuj0g",
       "uris": [
-        "https://bzzhr.to/r438os8pj09b",
-        "https://gofile.io/d/LO4ATV"
+        "https://gofile.io/d/l0ZUuj0g",
+        "https://bzzhr.to/api6caw25s1j"
       ],
-      "version": "v0.5.1",
+      "version": "Build 26756580",
       "provider": "SteamRIP"
     },
     {
@@ -22162,14 +22261,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Tiny Bookshop Free Download (v1.1.6)",
-      "size": "815 MB",
-      "uploadDate": "2026-05-18T15:12:31+00:00",
-      "url": "https://megadb.net/drez4yfdi02i",
+      "title": "Tiny Bookshop Free Download (v1.1.16)",
+      "size": "834 MB",
+      "uploadDate": "2026-12-07T09:50:25+00:00",
+      "url": "https://megadb.net/ec830ed2b978b6dc",
       "uris": [
-        "https://megadb.net/drez4yfdi02i"
+        "https://megadb.net/ec830ed2b978b6dc"
       ],
-      "version": "v1.1.6",
+      "version": "v1.1.16",
       "provider": "SteamRIP"
     },
     {
@@ -25704,15 +25803,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Clair Obscur: Expedition 33 Free Download (v68322)",
+      "title": "Clair Obscur: Expedition 33 Free Download",
       "size": "42.8 GB",
-      "uploadDate": "2026-07-01T20:54:58+00:00",
-      "url": "https://gofile.io/d/kTMKTX",
+      "uploadDate": "2026-12-07T15:18:13+00:00",
+      "url": "https://gofile.io/d/8rIgZUlP",
       "uris": [
-        "https://gofile.io/d/kTMKTX",
-        "https://bzzhr.to/9iuly7k1m3vz"
+        "https://gofile.io/d/8rIgZUlP",
+        "https://bzzhr.to/z1ld6whu629l"
       ],
-      "version": "v68322 (Build 22888437)",
+      "version": "Build 23765773",
       "provider": "SteamRIP"
     },
     {
@@ -33806,15 +33905,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Spirit City: Lofi Sessions Free Download (v2.5.0)",
-      "size": "4.5 GB",
-      "uploadDate": "2026-08-26T16:56:43+00:00",
-      "url": "https://bzzhr.to/89brbkpm10os",
+      "title": "Spirit City: Lofi Sessions Free Download (v2.6.1)",
+      "size": "5.3 GB",
+      "uploadDate": "2026-12-07T10:35:06+00:00",
+      "url": "https://bzzhr.to/ljkmikxo4p5b",
       "uris": [
-        "https://bzzhr.to/89brbkpm10os",
-        "https://fileditchfiles.st/balpha9/a31e4eaa3cdd67f5f81e/Spirit.City.Lofi.Sessions-SteamRIP.com.rar"
+        "https://bzzhr.to/ljkmikxo4p5b",
+        "https://gofile.io/d/cSR7Q0Cn"
       ],
-      "version": "Build 24882741",
+      "version": "v2.6.1",
       "provider": "SteamRIP"
     },
     {
@@ -36792,15 +36891,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Strike Force Heroes Free Download (v1.28)",
-      "size": "2.9 GB",
-      "uploadDate": "2026-12-02T03:00:36+00:00",
-      "url": "https://megadb.net/mszx00yjktmx",
+      "title": "Strike Force Heroes Free Download (v1.31)",
+      "size": "1.4 GB",
+      "uploadDate": "2026-12-07T10:22:10+00:00",
+      "url": "https://megadb.net/30b91ba95c0c155d",
       "uris": [
-        "https://megadb.net/mszx00yjktmx",
-        "https://bzzhr.to/d86jjjlm0q3t"
+        "https://megadb.net/30b91ba95c0c155d"
       ],
-      "version": "v1.28",
+      "version": "v1.31",
       "provider": "SteamRIP"
     },
     {
@@ -43196,14 +43294,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Good Pizza, Great Pizza Free Download (v5.57.4)",
-      "size": "1.29 GB",
-      "uploadDate": "2026-09-28T17:07:22+00:00",
-      "url": "https://bzzhr.to/zlaxhg5l14bg",
+      "title": "Good Pizza, Great Pizza Free Download (v5.62.0)",
+      "size": "1.37 GB",
+      "uploadDate": "2026-12-07T10:41:39+00:00",
+      "url": "https://megadb.net/0d1618402f9f37d8",
       "uris": [
-        "https://bzzhr.to/zlaxhg5l14bg"
+        "https://megadb.net/0d1618402f9f37d8"
       ],
-      "version": "Build 25515711",
+      "version": "v5.62.0",
       "provider": "SteamRIP"
     },
     {
@@ -56188,15 +56286,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Teardown Free Download (v2.2.0)",
-      "size": "7.6 GB",
-      "uploadDate": "2026-12-06T07:13:49+00:00",
-      "url": "https://bzzhr.to/0u2mkraq08ih",
+      "title": "Teardown Free Download",
+      "size": "8.8 GB",
+      "uploadDate": "2026-12-07T14:33:19+00:00",
+      "url": "https://bzzhr.to/t34wgoyt67r7",
       "uris": [
-        "https://bzzhr.to/0u2mkraq08ih",
-        "https://gofile.io/d/UMewbHT7"
+        "https://bzzhr.to/t34wgoyt67r7"
       ],
-      "version": "v2.2.0 (Build 26758720)",
+      "version": "Build 26758720",
       "provider": "SteamRIP"
     },
     {
@@ -59426,13 +59523,13 @@
     },
     {
       "title": "Euro Truck Simulator 2 Free Download",
-      "size": "36.1 GB",
-      "uploadDate": "2026-11-15T19:33:17+00:00",
-      "url": "https://gofile.io/d/MfrZaNmp",
+      "size": "36.5 GB",
+      "uploadDate": "2026-12-07T15:05:45+00:00",
+      "url": "https://bzzhr.to/5qgp5b6bf7md",
       "uris": [
-        "https://gofile.io/d/MfrZaNmp"
+        "https://bzzhr.to/5qgp5b6bf7md"
       ],
-      "version": "Build 26552251",
+      "version": "Build 26765198",
       "provider": "SteamRIP"
     },
     {
