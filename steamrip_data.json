@@ -1,7 +1,51 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-12T05:51:29+00:00",
+  "last_updated": "2026-12-12T22:04:13+00:00",
   "games": [
+    {
+      "title": "Dead as Disco Free Download",
+      "size": "6.7 GB",
+      "uploadDate": "2026-12-12T18:17:08+00:00",
+      "url": "https://bzzhr.to/pgyiv3rxoo5p",
+      "uris": [
+        "https://bzzhr.to/pgyiv3rxoo5p"
+      ],
+      "version": "Build 26577163",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Mycelarium Free Download",
+      "size": "76.1 MB",
+      "uploadDate": "2026-12-12T18:04:06+00:00",
+      "url": "https://bzzhr.to/05tk8vuf1ug1",
+      "uris": [
+        "https://bzzhr.to/05tk8vuf1ug1"
+      ],
+      "version": "Build 26620710",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Unharvest Free Download",
+      "size": "341.6 MB",
+      "uploadDate": "2026-12-12T17:44:58+00:00",
+      "url": "https://bzzhr.to/7z034hev39ul",
+      "uris": [
+        "https://bzzhr.to/7z034hev39ul"
+      ],
+      "version": "Build 27203048",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Water TD Free Download",
+      "size": "143 MB",
+      "uploadDate": "2026-12-12T17:38:19+00:00",
+      "url": "https://bzzhr.to/vdbbjw50io5l",
+      "uris": [
+        "https://bzzhr.to/vdbbjw50io5l"
+      ],
+      "version": "Build 26883505",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Professor Layton and the New World of Steam Free Download",
       "size": "15.9 GB",
@@ -454,14 +498,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "PC Store Together Free Download (Build 27149238 + Co-op)",
-      "size": "1.8 GB",
-      "uploadDate": "2026-12-05T04:53:27+00:00",
-      "url": "https://megadb.net/3ae53e2e0b283f14",
+      "title": "PC Store Together Free Download (v1.4.5 + Co-op)",
+      "size": "1.87 GB",
+      "uploadDate": "2026-12-12T06:10:22+00:00",
+      "url": "https://megadb.net/1e152a7a6a76274d",
       "uris": [
-        "https://megadb.net/3ae53e2e0b283f14"
+        "https://megadb.net/1e152a7a6a76274d"
       ],
-      "version": "Build 27149238",
+      "version": "v1.4.5",
       "provider": "SteamRIP"
     },
     {
@@ -2113,15 +2157,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "We Were Here Tomorrow Free Download (v1.2.0 + Co-op)",
+      "title": "We Were Here Tomorrow Free Download (v1.3.0 + Co-op)",
       "size": "8.3 GB",
-      "uploadDate": "2026-11-10T20:14:07+00:00",
-      "url": "https://bzzhr.to/e61j1z834tes",
+      "uploadDate": "2026-12-12T13:53:45+00:00",
+      "url": "https://bzzhr.to/5fnobzcghfk1",
       "uris": [
-        "https://bzzhr.to/e61j1z834tes",
-        "https://itsfileditchfiles.st/alpha42/3cee551b0cc723b1b3d7/We-Were-Here-Tomorrow-SteamRIP.com.rar"
+        "https://bzzhr.to/5fnobzcghfk1",
+        "https://gofile.io/d/Kcg8YQrd"
       ],
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "provider": "SteamRIP"
     },
     {
@@ -13837,9 +13881,10 @@
     {
       "title": "Forza Horizon 6 Free Download (v498.592 + Multiplayer)",
       "size": "140 GB",
-      "uploadDate": "2026-12-12T05:25:50+00:00",
-      "url": "https://bzzhr.to/47rgv78n1v4p",
+      "uploadDate": "2026-12-12T06:05:26+00:00",
+      "url": "https://gofile.io/d/YZuc52M6",
       "uris": [
+        "https://gofile.io/d/YZuc52M6",
         "https://bzzhr.to/47rgv78n1v4p",
         "https://itsfileditchfiles.st/balpha46/d3a8f4a0fc901b0cdb66/FH6-Update-Only-v483.970-SteamRIP.com.rar"
       ],
@@ -14008,17 +14053,6 @@
         "https://megadb.net/kq063aazlhy4"
       ],
       "version": "v1.3.0e (Build 24142603)",
-      "provider": "SteamRIP"
-    },
-    {
-      "title": "Dead as Disco Free Download",
-      "size": "6.7 GB",
-      "uploadDate": "2026-10-02T07:49:58+00:00",
-      "url": "https://bzzhr.to/mxf8aaqw6rm1",
-      "uris": [
-        "https://bzzhr.to/mxf8aaqw6rm1"
-      ],
-      "version": "Build 25647873",
       "provider": "SteamRIP"
     },
     {
@@ -19178,16 +19212,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Surviving Mars: Relaunched Free Download (v1.1.0)",
-      "size": "9.1 GB",
-      "uploadDate": "2026-09-09T18:13:39+00:00",
-      "url": "https://gofile.io/d/m0SW1Hq0",
+      "title": "Surviving Mars: Relaunched Free Download (v1.2.0.411514)",
+      "size": "10.3 GB",
+      "uploadDate": "2026-12-12T14:25:39+00:00",
+      "url": "https://gofile.io/d/7JsmwGF5",
       "uris": [
-        "https://gofile.io/d/m0SW1Hq0",
-        "https://bzzhr.to/e5mp2478iiz2",
-        "https://fileditchfiles.st/balpha17/836396c8249f733ca606/Surviving.Mars.Relaunched-SteamRIP.com.rar"
+        "https://gofile.io/d/7JsmwGF5",
+        "https://bzzhr.to/yaxszny52n32"
       ],
-      "version": "Build 24995074",
+      "version": "Build 26812332",
       "provider": "SteamRIP"
     },
     {
@@ -41164,15 +41197,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Wartales Free Download (v1.0.46587)",
-      "size": "14.8 GB",
-      "uploadDate": "2026-04-24T16:36:05+00:00",
-      "url": "https://gofile.io/d/yjhVbP",
+      "title": "Wartales Free Download (v1.0.49946)",
+      "size": "18.1 GB",
+      "uploadDate": "2026-12-12T14:08:29+00:00",
+      "url": "https://gofile.io/d/OTF6zL8l",
       "uris": [
-        "https://gofile.io/d/yjhVbP",
-        "https://fileditchfiles.me/file.php?f=/alpha2/8eecf6a15043cc9fba9e/Wartales-SteamRIP.com.rar"
+        "https://gofile.io/d/OTF6zL8l",
+        "https://bzzhr.to/i560dowj47ka"
       ],
-      "version": "v1.0.46587 (Build 22924407)",
+      "version": "v1.0.49946 (Build 27313846)",
       "provider": "SteamRIP"
     },
     {
@@ -53566,15 +53599,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Escape Simulator Free Download (v36237r)",
-      "size": "19.1 GB",
-      "uploadDate": "2025-09-29T01:28:00+00:00",
-      "url": "https://gofile.io/d/nidnCe",
+      "title": "Escape Simulator Free Download (Build 27315174)",
+      "size": "22.5 GB",
+      "uploadDate": "2026-12-12T13:31:09+00:00",
+      "url": "https://gofile.io/d/WhUws9JP",
       "uris": [
-        "https://gofile.io/d/nidnCe",
-        "https://bzzhr.to/2g4ect880bgq"
+        "https://gofile.io/d/WhUws9JP",
+        "https://bzzhr.to/o80mmv8rh0o6"
       ],
-      "version": "v36237r",
+      "version": "Build 27315174",
       "provider": "SteamRIP"
     },
     {
@@ -59573,7 +59606,7 @@
     {
       "title": "Euro Truck Simulator 2 Free Download",
       "size": "36.5 GB",
-      "uploadDate": "2026-12-07T15:05:45+00:00",
+      "uploadDate": "2026-12-12T16:28:36+00:00",
       "url": "https://bzzhr.to/5qgp5b6bf7md",
       "uris": [
         "https://bzzhr.to/5qgp5b6bf7md"
