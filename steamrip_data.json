@@ -1,7 +1,18 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-12T22:04:13+00:00",
+  "last_updated": "2026-12-13T13:22:25+00:00",
   "games": [
+    {
+      "title": "Guns of Eschaton Free Download (v108718)",
+      "size": "38.5 GB",
+      "uploadDate": "2026-12-13T12:33:43+00:00",
+      "url": "https://bzzhr.to/i137jzuoa02q",
+      "uris": [
+        "https://bzzhr.to/i137jzuoa02q"
+      ],
+      "version": "Build 27318250",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Dead as Disco Free Download",
       "size": "6.7 GB",
@@ -14269,7 +14280,7 @@
     {
       "title": "Beyond Sandbox Free Download",
       "size": "9 GB",
-      "uploadDate": "2026-04-29T16:40:55+00:00",
+      "uploadDate": "2026-12-13T10:29:36+00:00",
       "url": "https://gofile.io/d/a1Em5T",
       "uris": [
         "https://gofile.io/d/a1Em5T",
@@ -15834,14 +15845,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "DrainSim Free Download (v0.3.1.07)",
-      "size": "3.3 GB",
-      "uploadDate": "2026-07-05T15:27:38+00:00",
-      "url": "https://bzzhr.to/8g3bze647rtd",
+      "title": "DrainSim Free Download",
+      "size": "16.6 GB",
+      "uploadDate": "2026-12-13T11:09:10+00:00",
+      "url": "https://gofile.io/d/iB2aXpSt",
       "uris": [
-        "https://bzzhr.to/8g3bze647rtd"
+        "https://gofile.io/d/iB2aXpSt",
+        "https://bzzhr.to/nqvlfp12bl5s"
       ],
-      "version": "v0.3.1.07",
+      "version": "Build 27214976",
       "provider": "SteamRIP"
     },
     {
@@ -17678,16 +17690,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Hytale Free Download (v0.5.2)",
-      "size": "3.7 GB",
-      "uploadDate": "2026-05-30T21:59:22+00:00",
-      "url": "https://gofile.io/d/q6iCOL",
+      "title": "Hytale Free Download (v0.8.1)",
+      "size": "4.2 GB",
+      "uploadDate": "2026-12-13T12:00:38+00:00",
+      "url": "https://bzzhr.to/83twpnhm7fuq",
       "uris": [
-        "https://gofile.io/d/q6iCOL",
-        "https://fileditchfiles.me/file.php?f=/alpha6/a1ddfb2c06979366e57d/Hytale-SteamRIP.com.rar",
-        "https://megadb.net/r2jc5813tqv4"
+        "https://bzzhr.to/83twpnhm7fuq",
+        "https://megadb.net/4b1b5895093aa5ad"
       ],
-      "version": "v0.5.2",
+      "version": "v0.8.1",
       "provider": "SteamRIP"
     },
     {
@@ -35511,16 +35522,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "BioShock Infinite Free Download",
-      "size": "39.9 GB",
-      "uploadDate": "2026-04-11T23:58:21+00:00",
-      "url": "https://1fichier.com/?3wsgfr3l744h1wigql92",
+      "title": "BioShock Infinite Free Download (v1.0.29795)",
+      "size": "54 GB",
+      "uploadDate": "2026-12-13T12:40:43+00:00",
+      "url": "https://gofile.io/d/grDiF7km",
       "uris": [
-        "https://1fichier.com/?3wsgfr3l744h1wigql92",
-        "https://www.filecrypt.cc/Container/D5F4C564ED",
-        "https://bzzhr.to/tlvke8hv4ddu"
+        "https://gofile.io/d/grDiF7km",
+        "https://bzzhr.to/hyzv1h3exz25"
       ],
-      "version": "Build 8720311",
+      "version": "v1.0.29795",
       "provider": "SteamRIP"
     },
     {
@@ -49550,16 +49560,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Persona 4 Golden Free Download (Rev.2023)",
-      "size": "7.9 GB",
-      "uploadDate": "2026-09-28T13:03:33+00:00",
-      "url": "https://1fichier.com/?42f51olvgjinui65v2mx",
+      "title": "Persona 4 Golden Free Download (v1.05)",
+      "size": "8.1 GB",
+      "uploadDate": "2026-12-13T13:12:20+00:00",
+      "url": "https://gofile.io/d/EnSPb8Vb",
       "uris": [
-        "https://1fichier.com/?42f51olvgjinui65v2mx",
-        "https://bzzhr.to/nnenm016uhxa",
-        "https://megadb.net/tm9vb1kis4fd"
+        "https://gofile.io/d/EnSPb8Vb",
+        "https://bzzhr.to/5vizee9nkia5"
       ],
-      "version": "Rev.2023",
+      "version": "v1.05",
       "provider": "SteamRIP"
     },
     {
@@ -55879,15 +55888,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Hearts of Iron IV Free Download (v1.20.1)",
+      "title": "Hearts of Iron IV Free Download (v1.20.2)",
       "size": "6.01 GB",
-      "uploadDate": "2026-11-30T00:59:23+00:00",
-      "url": "https://gofile.io/d/CWAelKrS",
+      "uploadDate": "2026-12-13T12:53:15+00:00",
+      "url": "https://gofile.io/d/grDiF7km",
       "uris": [
-        "https://gofile.io/d/CWAelKrS",
-        "https://bzzhr.to/sh1jpkq8mjkq"
+        "https://gofile.io/d/grDiF7km",
+        "https://bzzhr.to/koukdpz523r4"
       ],
-      "version": "v1.20.1.0.0fd1",
+      "version": "v1.20.2.0.25c1",
       "provider": "SteamRIP"
     },
     {
