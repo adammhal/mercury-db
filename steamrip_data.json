@@ -1,7 +1,40 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-13T13:22:25+00:00",
+  "last_updated": "2026-12-14T07:50:32+00:00",
   "games": [
+    {
+      "title": "10 Million Pixels Free Download",
+      "size": "235.7 MB",
+      "uploadDate": "2026-12-13T17:35:20+00:00",
+      "url": "https://bzzhr.to/gi3d84g1id8i",
+      "uris": [
+        "https://bzzhr.to/gi3d84g1id8i"
+      ],
+      "version": "Build 27298438",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Abyssal Lapidary Free Download",
+      "size": "7.9 GB",
+      "uploadDate": "2026-12-13T17:25:43+00:00",
+      "url": "https://bzzhr.to/oa4x3kvwedhm",
+      "uris": [
+        "https://bzzhr.to/oa4x3kvwedhm"
+      ],
+      "version": "Build 27309189",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "DeCube Free Download",
+      "size": "184 MB",
+      "uploadDate": "2026-12-13T15:38:50+00:00",
+      "url": "https://bzzhr.to/741d0beu176t",
+      "uris": [
+        "https://bzzhr.to/741d0beu176t"
+      ],
+      "version": "Build 27355066",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Guns of Eschaton Free Download (v108718)",
       "size": "38.5 GB",
@@ -4645,15 +4678,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Dressmaker Free Download (Build 26869276)",
-      "size": "329 MB",
-      "uploadDate": "2026-11-24T18:30:44+00:00",
-      "url": "https://megadb.net/555ad24266efd2b6",
+      "title": "Dressmaker Free Download",
+      "size": "362.2 MB",
+      "uploadDate": "2026-12-13T17:18:50+00:00",
+      "url": "https://bzzhr.to/3rkd6ulube4u",
       "uris": [
-        "https://megadb.net/555ad24266efd2b6",
-        "https://itsfileditchfiles.st/alpha45/49f765fe98e072b94c27/Dressmaker-SteamRIP.com.rar"
+        "https://bzzhr.to/3rkd6ulube4u"
       ],
-      "version": "Build 26869276",
+      "version": "Build 27200779",
       "provider": "SteamRIP"
     },
     {
