@@ -1,7 +1,18 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-14T07:50:32+00:00",
+  "last_updated": "2026-12-15T10:03:40+00:00",
   "games": [
+    {
+      "title": "GEARSMITH Free Download",
+      "size": "289.7 MB",
+      "uploadDate": "2026-12-14T17:12:44+00:00",
+      "url": "https://bzzhr.to/6uherkxne93f",
+      "uris": [
+        "https://bzzhr.to/6uherkxne93f"
+      ],
+      "version": "Build 27377690",
+      "provider": "SteamRIP"
+    },
     {
       "title": "10 Million Pixels Free Download",
       "size": "235.7 MB",
@@ -692,15 +703,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Dungeonbound Free Download (v1.0.21)",
-      "size": "282 MB",
-      "uploadDate": "2026-11-29T19:43:02+00:00",
-      "url": "https://gofile.io/d/ScsYbq88",
+      "title": "Dungeonbound Free Download (v1.0.31)",
+      "size": "307 MB",
+      "uploadDate": "2026-12-14T12:01:16+00:00",
+      "url": "https://megadb.net/2b0f0b9e0010f8a7",
       "uris": [
-        "https://gofile.io/d/ScsYbq88",
-        "https://megadb.net/c33ac84edd3a0019"
+        "https://megadb.net/2b0f0b9e0010f8a7"
       ],
-      "version": "v1.0.21",
+      "version": "v1.0.31",
       "provider": "SteamRIP"
     },
     {
@@ -3946,14 +3956,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Needle In A Haystack Free Download (v1.2.7 + Co-op)",
+      "title": "Needle In A Haystack Free Download (v1.3.2 + Co-op)",
       "size": "682 MB",
-      "uploadDate": "2026-10-27T11:33:03+00:00",
-      "url": "https://megadb.net/bcbdedbb45e15210",
+      "uploadDate": "2026-12-14T14:27:04+00:00",
+      "url": "https://megadb.net/8052221c50c8cbb9",
       "uris": [
-        "https://megadb.net/bcbdedbb45e15210"
+        "https://megadb.net/8052221c50c8cbb9"
       ],
-      "version": "v1.2.7",
+      "version": "v1.3.2",
       "provider": "SteamRIP"
     },
     {
@@ -6655,13 +6665,13 @@
     },
     {
       "title": "Big Ambitions Free Download",
-      "size": "2.62 GB",
-      "uploadDate": "2026-09-16T01:09:04+00:00",
-      "url": "https://bzzhr.to/p02bxlza48q2",
+      "size": "3 GB",
+      "uploadDate": "2026-12-14T19:49:19+00:00",
+      "url": "https://bzzhr.to/ffdpt3f880ed",
       "uris": [
-        "https://bzzhr.to/p02bxlza48q2"
+        "https://bzzhr.to/ffdpt3f880ed"
       ],
-      "version": "Build 25231854",
+      "version": "Build 25482473",
       "provider": "SteamRIP"
     },
     {
@@ -13090,15 +13100,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "007 First Light Free Download (v1.3.1)",
-      "size": "49.3 GB",
-      "uploadDate": "2026-10-30T23:18:10+00:00",
-      "url": "https://itsfileditchfiles.st/balpha39/fa64b221881aa4d09a7c/007-First-Light-SteamRIP.com.rar",
+      "title": "007 First Light Free Download (v1.4.0)",
+      "size": "49.7 GB",
+      "uploadDate": "2026-12-14T15:11:24+00:00",
+      "url": "https://gofile.io/d/diY5eOpH",
       "uris": [
-        "https://itsfileditchfiles.st/balpha39/fa64b221881aa4d09a7c/007-First-Light-SteamRIP.com.rar",
-        "https://bzzhr.to/hy0bpkwo3mfc"
+        "https://gofile.io/d/diY5eOpH",
+        "https://bzzhr.to/nn0jllnaq0yh"
       ],
-      "version": "v1.3.1",
+      "version": "v1.4.0",
       "provider": "SteamRIP"
     },
     {
@@ -13710,15 +13720,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Paralives Free Download (v0.1.8)",
-      "size": "5.22 GB",
-      "uploadDate": "2026-10-16T04:01:27+00:00",
-      "url": "https://bzzhr.to/vevyunfvbgdh",
+      "title": "Paralives Free Download (v0.1.10b)",
+      "size": "6.68 GB",
+      "uploadDate": "2026-12-14T12:52:52+00:00",
+      "url": "https://bzzhr.to/qqq5b57yuyud",
       "uris": [
-        "https://bzzhr.to/vevyunfvbgdh",
-        "https://gofile.io/d/6cH8E8kK"
+        "https://bzzhr.to/qqq5b57yuyud",
+        "https://gofile.io/d/ZWTdwoh1"
       ],
-      "version": "v0.1.8 (Build 24865102)",
+      "version": "v0.1.10b (Build 27266132)",
       "provider": "SteamRIP"
     },
     {
@@ -15685,14 +15695,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Megastore Simulator Free Download (Build 22344177)",
-      "size": "5.5 GB",
-      "uploadDate": "2026-03-15T06:56:47+00:00",
-      "url": "https://bzzhr.to/y8nudbk75ao1",
+      "title": "Megastore Simulator Free Download",
+      "size": "3.3 GB",
+      "uploadDate": "2026-12-14T20:23:07+00:00",
+      "url": "https://bzzhr.to/t874ybl2ox7m",
       "uris": [
-        "https://bzzhr.to/y8nudbk75ao1"
+        "https://bzzhr.to/t874ybl2ox7m"
       ],
-      "version": "Build 22344177",
+      "version": "Build 27151935",
       "provider": "SteamRIP"
     },
     {
@@ -16376,14 +16386,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Terra Firma 2 Free Download (Build 21202198)",
-      "size": "558 MB",
-      "uploadDate": "2026-02-23T13:52:29+00:00",
-      "url": "https://bzzhr.to//w4zly6exzyax",
+      "title": "Terra Firma 2 Free Download",
+      "size": "588.5 MB",
+      "uploadDate": "2026-12-14T20:20:17+00:00",
+      "url": "https://bzzhr.to/n7xv25isu1e8",
       "uris": [
-        "https://bzzhr.to//w4zly6exzyax"
+        "https://bzzhr.to/n7xv25isu1e8"
       ],
-      "version": "Build 21202198",
+      "version": "Build 24940438",
       "provider": "SteamRIP"
     },
     {
@@ -21354,15 +21364,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Hollow Knight: Silksong Free Download (v1.1.33339)",
+      "title": "Hollow Knight: Silksong Free Download (v1.1.33404)",
       "size": "4.4 GB",
-      "uploadDate": "2026-12-11T19:33:06+00:00",
-      "url": "https://gofile.io/d/vkBpMbVJ",
+      "uploadDate": "2026-12-14T13:47:25+00:00",
+      "url": "https://gofile.io/d/6vKT034S",
       "uris": [
-        "https://gofile.io/d/vkBpMbVJ",
-        "https://bzzhr.to/lc82hg0gg41j"
+        "https://gofile.io/d/6vKT034S",
+        "https://bzzhr.to/8y2hhgpuapot"
       ],
-      "version": "v1.1.33339",
+      "version": "v1.1.33404",
       "provider": "SteamRIP"
     },
     {
@@ -23232,15 +23242,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "BioShock 2 Remastered Free Download (Build 8552776)",
-      "size": "20.0 GB",
-      "uploadDate": "2025-07-15T12:39:47+00:00",
-      "url": "https://gofile.io/d/v0p0lV",
+      "title": "BioShock 2 Remastered Free Download (v1.0.29853)",
+      "size": "13 GB",
+      "uploadDate": "2026-12-14T13:20:22+00:00",
+      "url": "https://gofile.io/d/4lmPu2jl",
       "uris": [
-        "https://gofile.io/d/v0p0lV",
-        "https://bzzhr.to/8wghdgi17oec"
+        "https://gofile.io/d/4lmPu2jl",
+        "https://bzzhr.to/wb8pjn2ggwi2"
       ],
-      "version": "Build 8552776",
+      "version": "v1.0.29853",
       "provider": "SteamRIP"
     },
     {
@@ -25825,13 +25835,13 @@
     },
     {
       "title": "Kingdom’s Deck Free Download",
-      "size": "746 MB",
-      "uploadDate": "2026-06-07T09:42:08+00:00",
-      "url": "https://megadb.net/cbwleobxcz8v",
+      "size": "858.9 MB",
+      "uploadDate": "2026-12-14T20:15:17+00:00",
+      "url": "https://bzzhr.to/0vakm1zbg5ri",
       "uris": [
-        "https://megadb.net/cbwleobxcz8v"
+        "https://bzzhr.to/0vakm1zbg5ri"
       ],
-      "version": "Build 18261318",
+      "version": "Build 21713278",
       "provider": "SteamRIP"
     },
     {
@@ -27648,13 +27658,13 @@
     {
       "title": "METAL GEAR SOLID 3: Snake Eater – Master Collection Free Download (v3.0.0)",
       "size": "18.4 GB",
-      "uploadDate": "2026-10-02T18:28:53+00:00",
+      "uploadDate": "2026-12-14T23:34:23+00:00",
       "url": "https://1fichier.com/?1sk0qcfir6puxzft6g6g",
       "uris": [
         "https://1fichier.com/?1sk0qcfir6puxzft6g6g",
         "https://www.filecrypt.cc/Container/20DD90F003",
         "https://bzzhr.to/rj48y0lolu5f",
-        "https://bzzhr.to/8bq54c0xbpds"
+        "https://bzzhr.to/8371b8m2xz4t"
       ],
       "version": "v3.0.0 (Build 21758236)",
       "provider": "SteamRIP"
@@ -31137,14 +31147,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Dale & Dawson Stationery Supplies Free Download (v1.5.0 + Multiplayer)",
+      "title": "Dale & Dawson Stationery Supplies Free Download (v1.7.0 + Multiplayer)",
       "size": "940 MB",
-      "uploadDate": "2025-01-29T14:37:24+00:00",
-      "url": "https://megadb.net/a2f0xu6m6xjm",
+      "uploadDate": "2026-12-14T12:00:11+00:00",
+      "url": "https://megadb.net/2c13fbba18db2159",
       "uris": [
-        "https://megadb.net/a2f0xu6m6xjm"
+        "https://megadb.net/2c13fbba18db2159"
       ],
-      "version": "v1.5.0",
+      "version": "v1.7.0",
       "provider": "SteamRIP"
     },
     {
@@ -33876,16 +33886,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "POSTAL 2 Free Download (Build 11052972)",
+      "title": "POSTAL 2 Free Download (v5100)",
       "size": "3.4 GB",
-      "uploadDate": "2026-05-09T15:15:55+00:00",
-      "url": "https://megadb.net/afgojndgxmgs",
+      "uploadDate": "2026-12-14T12:07:43+00:00",
+      "url": "https://gofile.io/d/KBuwSnEP",
       "uris": [
-        "https://megadb.net/afgojndgxmgs",
-        "https://bzzhr.to/3udq2kvfmh7s",
-        "https://fileditchfiles.me/file.php?f=/alpha4/511f52945f118bdcfe15/POSTAL-2-SteamRIP.com.rar"
+        "https://gofile.io/d/KBuwSnEP",
+        "https://megadb.net/3ead373bfc0edcbc"
       ],
-      "version": "Build 11052972",
+      "version": "v5100",
       "provider": "SteamRIP"
     },
     {
@@ -50402,14 +50411,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Tank Mechanic Simulator Free Download (v1.4.0)",
-      "size": "8.4 GB",
-      "uploadDate": "2024-02-29T04:22:12+00:00",
-      "url": "https://megadb.net/1l888mxyz0l2",
+      "title": "Tank Mechanic Simulator Free Download (Build 27228132)",
+      "size": "10.6 GB",
+      "uploadDate": "2026-12-14T13:30:18+00:00",
+      "url": "https://gofile.io/d/6Wb3r48T",
       "uris": [
-        "https://megadb.net/1l888mxyz0l2"
+        "https://gofile.io/d/6Wb3r48T",
+        "https://bzzhr.to/mmlpn3xpvh0d"
       ],
-      "version": "v1.4.0",
+      "version": "Build 27228132",
       "provider": "SteamRIP"
     },
     {
@@ -55922,10 +55932,10 @@
     {
       "title": "Hearts of Iron IV Free Download (v1.20.2)",
       "size": "6.01 GB",
-      "uploadDate": "2026-12-13T12:53:15+00:00",
-      "url": "https://gofile.io/d/grDiF7km",
+      "uploadDate": "2026-12-14T12:56:03+00:00",
+      "url": "https://gofile.io/d/kj8DOf09",
       "uris": [
-        "https://gofile.io/d/grDiF7km",
+        "https://gofile.io/d/kj8DOf09",
         "https://bzzhr.to/koukdpz523r4"
       ],
       "version": "v1.20.2.0.25c1",
