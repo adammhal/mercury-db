@@ -1,15 +1,26 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-16T05:56:39+00:00",
+  "last_updated": "2026-12-16T17:10:28+00:00",
   "games": [
+    {
+      "title": "Defilade Free Download (v0.1.240)",
+      "size": "5.7 GB",
+      "uploadDate": "2026-12-16T15:16:58+00:00",
+      "url": "https://bzzhr.to/94q6lmjdteil",
+      "uris": [
+        "https://bzzhr.to/94q6lmjdteil"
+      ],
+      "version": "v0.1.240",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Grand Theft Auto VI / GTA 6 Free Download (v1.0.2.1)",
       "size": "194 GB",
-      "uploadDate": "2026-12-15T21:03:53+00:00",
+      "uploadDate": "2026-12-16T15:29:32+00:00",
       "url": "https://bzzhr.to/tm6zkbbzs45n",
       "uris": [
         "https://bzzhr.to/tm6zkbbzs45n",
-        "https://gofile.io/d/ohLIqc5Z"
+        "https://gofile.io/d/Bu91iTlt"
       ],
       "version": "v1.0.2.1",
       "provider": "SteamRIP"
@@ -26609,15 +26620,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "inZOI Free Download (v20261203.17797.W)",
+      "title": "inZOI Free Download (v20261208.17895.W)",
       "size": "38.3 GB",
-      "uploadDate": "2026-12-08T22:46:47+00:00",
-      "url": "https://bzzhr.to/46hnm0pksspc",
+      "uploadDate": "2026-12-16T13:52:15+00:00",
+      "url": "https://bzzhr.to/2j3ax744pkdt",
       "uris": [
-        "https://bzzhr.to/46hnm0pksspc",
-        "https://gofile.io/d/TuIh3bL0"
+        "https://bzzhr.to/2j3ax744pkdt",
+        "https://gofile.io/d/kX0aRTyJ"
       ],
-      "version": "v20261203.17797.W (Build 27131123)",
+      "version": "v20261208.17895.W (Build 27224957)",
       "provider": "SteamRIP"
     },
     {
@@ -30375,10 +30386,11 @@
     {
       "title": "Metaphor: ReFantazio Free Download (v1.0.13.0)",
       "size": "40.8 GB",
-      "uploadDate": "2026-12-15T13:24:14+00:00",
+      "uploadDate": "2026-12-16T13:21:25+00:00",
       "url": "https://bzzhr.to/mo8xafz3jouw",
       "uris": [
-        "https://bzzhr.to/mo8xafz3jouw"
+        "https://bzzhr.to/mo8xafz3jouw",
+        "https://gofile.io/d/sE0QPPIT"
       ],
       "version": "v1.0.13.0",
       "provider": "SteamRIP"
