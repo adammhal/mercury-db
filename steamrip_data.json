@@ -1,7 +1,19 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-16T17:10:28+00:00",
+  "last_updated": "2026-12-17T00:02:19+00:00",
   "games": [
+    {
+      "title": "Sandcastle Free Download",
+      "size": "639.3 MB",
+      "uploadDate": "2026-12-16T20:51:05+00:00",
+      "url": "https://megadb.net/bef890f8a569fee0",
+      "uris": [
+        "https://megadb.net/bef890f8a569fee0",
+        "https://bzzhr.to/k62z3jc11xod"
+      ],
+      "version": "Build 27379051",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Defilade Free Download (v0.1.240)",
       "size": "5.7 GB",
@@ -644,15 +656,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Warhammer 40,000: Dawn of War IV Free Download",
+      "title": "Warhammer 40,000: Dawn of War IV Free Download (Build 27288060)",
       "size": "65.4 GB",
-      "uploadDate": "2026-12-02T05:50:03+00:00",
-      "url": "https://gofile.io/d/ok2Bighs",
+      "uploadDate": "2026-12-16T22:53:15+00:00",
+      "url": "https://gofile.io/d/p3kpcSsd",
       "uris": [
-        "https://gofile.io/d/ok2Bighs",
-        "https://bzzhr.to/jbh3bljikqtg"
+        "https://gofile.io/d/p3kpcSsd",
+        "https://bzzhr.to/2nnt8ib21rz1"
       ],
-      "version": "Build 26978849",
+      "version": "Build 27288060",
       "provider": "SteamRIP"
     },
     {
@@ -16727,15 +16739,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "REANIMAL Free Download (v367303)",
-      "size": "13.2 GB",
-      "uploadDate": "2026-08-07T22:52:57+00:00",
-      "url": "https://bzzhr.to/g7fjs8qqpddd",
+      "title": "REANIMAL Free Download (v376329)",
+      "size": "14.4 GB",
+      "uploadDate": "2026-12-16T23:44:21+00:00",
+      "url": "https://bzzhr.to/n1l9i4sjkg6f",
       "uris": [
-        "https://bzzhr.to/g7fjs8qqpddd",
-        "https://gofile.io/d/hVHg0h"
+        "https://bzzhr.to/n1l9i4sjkg6f"
       ],
-      "version": "v367303",
+      "version": "v376329",
       "provider": "SteamRIP"
     },
     {
@@ -42625,16 +42636,16 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Sprocket Free Download (v0.2.16b)",
-      "size": "706 MB",
-      "uploadDate": "2025-06-19T06:24:26+00:00",
-      "url": "https://gofile.io/d/3hhJGV",
+      "title": "Sprocket Free Download (v0.2.56.3)",
+      "size": "2.1 GB",
+      "uploadDate": "2026-12-16T21:06:22+00:00",
+      "url": "https://gofile.io/d/Iyue5RaD",
       "uris": [
-        "https://gofile.io/d/3hhJGV",
-        "https://megadb.net/v5c30078vl47",
-        "https://bzzhr.to/47rwjw06oxfq"
+        "https://gofile.io/d/Iyue5RaD",
+        "https://megadb.net/71d09f8cc5c9a690",
+        "https://bzzhr.to/hxhulejpmvzm"
       ],
-      "version": "v0.2.16b",
+      "version": "Build 26757044",
       "provider": "SteamRIP"
     },
     {
@@ -56857,17 +56868,18 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "GUILTY GEAR -STRIVE- Free Download (v1.3.6.0 + Multiplayer)",
-      "size": "29.1 GB",
-      "uploadDate": "2026-10-07T17:46:34+00:00",
-      "url": "https://bzzhr.to/ehlnge9ptwcs",
+      "title": "GUILTY GEAR -STRIVE- Free Download (v1.3.7.0 + Multiplayer)",
+      "size": "29.8 GB",
+      "uploadDate": "2026-12-16T23:42:18+00:00",
+      "url": "https://gofile.io/d/hVHg0h",
       "uris": [
-        "https://bzzhr.to/ehlnge9ptwcs",
-        "https://gofile.io/d/vBGR6p5b",
+        "https://gofile.io/d/hVHg0h",
+        "https://gofile.io/d/xqVqPrOr",
+        "https://bzzhr.to/y85yb984w9pe",
         "https://gofile.io/d/GpyKAY",
         "https://bzzhr.to/u1icezz9gkub"
       ],
-      "version": "v1.3.6.0",
+      "version": "v1.3.7.0",
       "provider": "SteamRIP"
     },
     {
