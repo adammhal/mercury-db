@@ -1,7 +1,29 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-18T05:15:27+00:00",
+  "last_updated": "2026-12-18T12:39:05+00:00",
   "games": [
+    {
+      "title": "Fishbowl Free Download",
+      "size": "159.2 MB",
+      "uploadDate": "2026-12-18T11:54:07+00:00",
+      "url": "https://bzzhr.to/mplj952icrzo",
+      "uris": [
+        "https://bzzhr.to/mplj952icrzo"
+      ],
+      "version": "Build 22921173",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Peripeteia Free Download",
+      "size": "3.5 GB",
+      "uploadDate": "2026-12-18T05:38:20+00:00",
+      "url": "https://bzzhr.to/3rf5oukk8iyz",
+      "uris": [
+        "https://bzzhr.to/3rf5oukk8iyz"
+      ],
+      "version": "Build 27452039",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Turing Complete Free Download",
       "size": "274.1 MB",
@@ -15590,15 +15612,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Beatblock Free Download (Build 22093925)",
-      "size": "425.5 MB",
-      "uploadDate": "2026-04-11T02:36:05+00:00",
-      "url": "https://fileditchfiles.me/file.php?f=/alpha1/ab9bb949b43ade390899/Beatblock-SteamRIP.com.rar",
+      "title": "Beatblock Free Download",
+      "size": "727.8 MB",
+      "uploadDate": "2026-12-18T11:58:05+00:00",
+      "url": "https://bzzhr.to/eilrnjj9sfe9",
       "uris": [
-        "https://fileditchfiles.me/file.php?f=/alpha1/ab9bb949b43ade390899/Beatblock-SteamRIP.com.rar",
-        "https://bzzhr.to/qqgfjnxrynfq"
+        "https://bzzhr.to/eilrnjj9sfe9"
       ],
-      "version": "Build 22093925",
+      "version": "Build 27420843",
       "provider": "SteamRIP"
     },
     {
@@ -34868,17 +34889,6 @@
         "https://megadb.net/5utxb3q1uecl"
       ],
       "version": "Build 9634379",
-      "provider": "SteamRIP"
-    },
-    {
-      "title": "Phantom Rose 2 Sapphire Free Download (v1.2.3)",
-      "size": "358 MB",
-      "uploadDate": "2024-09-03T13:57:36+00:00",
-      "url": "https://megadb.net/y54z3uasydqk",
-      "uris": [
-        "https://megadb.net/y54z3uasydqk"
-      ],
-      "version": "v1.2.3",
       "provider": "SteamRIP"
     },
     {
@@ -56940,14 +56950,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Project Zomboid Free Download (Build 25485521 + Multiplayer)",
-      "size": "4.7 GB",
-      "uploadDate": "2026-09-30T17:38:24+00:00",
-      "url": "https://bzzhr.to/ijvxifbx5sgh",
+      "title": "Project Zomboid Free Download",
+      "size": "5 GB",
+      "uploadDate": "2026-12-18T09:19:54+00:00",
+      "url": "https://bzzhr.to/m535rdtfeq9a",
       "uris": [
-        "https://bzzhr.to/ijvxifbx5sgh"
+        "https://bzzhr.to/m535rdtfeq9a"
       ],
-      "version": "Build 25485521",
+      "version": "Build 27379912",
       "provider": "SteamRIP"
     },
     {
