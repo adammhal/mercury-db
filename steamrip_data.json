@@ -1,7 +1,128 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-17T22:02:37+00:00",
+  "last_updated": "2026-12-18T05:15:27+00:00",
   "games": [
+    {
+      "title": "Turing Complete Free Download",
+      "size": "274.1 MB",
+      "uploadDate": "2026-12-18T02:32:26+00:00",
+      "url": "https://bzzhr.to/qqmaw7geyzc3",
+      "uris": [
+        "https://bzzhr.to/qqmaw7geyzc3"
+      ],
+      "version": "Build 27439135",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Money for Girls: Amortized Free Download",
+      "size": "1.2 GB",
+      "uploadDate": "2026-12-18T02:19:55+00:00",
+      "url": "https://bzzhr.to/64mf26dokmby",
+      "uris": [
+        "https://bzzhr.to/64mf26dokmby"
+      ],
+      "version": "Build 27490074",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Citystate Metropolis Free Download",
+      "size": "3 GB",
+      "uploadDate": "2026-12-18T02:19:37+00:00",
+      "url": "https://bzzhr.to/it2l8bcl1osc",
+      "uris": [
+        "https://bzzhr.to/it2l8bcl1osc"
+      ],
+      "version": "Build 27369800",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Mesmalie Free Download",
+      "size": "176.5 MB",
+      "uploadDate": "2026-12-18T02:03:24+00:00",
+      "url": "https://bzzhr.to/dz2c8iq1gaox",
+      "uris": [
+        "https://bzzhr.to/dz2c8iq1gaox"
+      ],
+      "version": "Build 27481216",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Milki Delivery Free Download",
+      "size": "224.1 MB",
+      "uploadDate": "2026-12-18T02:01:40+00:00",
+      "url": "https://bzzhr.to/hm36176jj1o3",
+      "uris": [
+        "https://bzzhr.to/hm36176jj1o3"
+      ],
+      "version": "Build 27170940",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Funeral for the Sun Free Download",
+      "size": "1018.1 MB",
+      "uploadDate": "2026-12-17T22:30:57+00:00",
+      "url": "https://bzzhr.to/reyz70pnjb89",
+      "uris": [
+        "https://bzzhr.to/reyz70pnjb89"
+      ],
+      "version": "Build 27203392",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Drawquarium Free Download",
+      "size": "397.5 MB",
+      "uploadDate": "2026-12-17T22:25:48+00:00",
+      "url": "https://bzzhr.to/s05sw7veep9w",
+      "uris": [
+        "https://bzzhr.to/s05sw7veep9w"
+      ],
+      "version": "Build 27481367",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Message From Aliens Free Download",
+      "size": "112.5 MB",
+      "uploadDate": "2026-12-17T22:20:31+00:00",
+      "url": "https://bzzhr.to/x7hxf70s5433",
+      "uris": [
+        "https://bzzhr.to/x7hxf70s5433"
+      ],
+      "version": "Build 27436188",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "GrimKeep Free Download",
+      "size": "499.7 MB",
+      "uploadDate": "2026-12-17T22:16:15+00:00",
+      "url": "https://bzzhr.to/in2yo21yhhcf",
+      "uris": [
+        "https://bzzhr.to/in2yo21yhhcf"
+      ],
+      "version": "Build 27320823",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Nocturnal 2 Free Download",
+      "size": "1.3 GB",
+      "uploadDate": "2026-12-17T22:14:52+00:00",
+      "url": "https://bzzhr.to/wswgjnm7u8oq",
+      "uris": [
+        "https://bzzhr.to/wswgjnm7u8oq"
+      ],
+      "version": "Build 26737506",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Sushiamo Free Download",
+      "size": "183.5 MB",
+      "uploadDate": "2026-12-17T22:09:35+00:00",
+      "url": "https://bzzhr.to/i7gzv6avryi6",
+      "uris": [
+        "https://bzzhr.to/i7gzv6avryi6"
+      ],
+      "version": "Build 27147684",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Chef Knight Free Download",
       "size": "161 MB",
@@ -106,13 +227,13 @@
     },
     {
       "title": "Abyssal Lapidary Free Download",
-      "size": "7.9 GB",
-      "uploadDate": "2026-12-13T17:25:43+00:00",
-      "url": "https://bzzhr.to/oa4x3kvwedhm",
+      "size": "8.13 GB",
+      "uploadDate": "2026-12-17T23:26:47+00:00",
+      "url": "https://bzzhr.to/2vggj2gra5mm",
       "uris": [
-        "https://bzzhr.to/oa4x3kvwedhm"
+        "https://bzzhr.to/2vggj2gra5mm"
       ],
-      "version": "Build 27309189",
+      "version": "Build 27375866",
       "provider": "SteamRIP"
     },
     {
@@ -931,14 +1052,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Mimic Party Free Download (Build 26008035 + Multiplayer)",
-      "size": "367.5 MB",
-      "uploadDate": "2026-11-15T15:26:53+00:00",
-      "url": "https://bzzhr.to/chybpvr3285m",
+      "title": "Mimic Party Free Download",
+      "size": "534.6 MB",
+      "uploadDate": "2026-12-17T22:37:23+00:00",
+      "url": "https://bzzhr.to/b1ek39kf8rtg",
       "uris": [
-        "https://bzzhr.to/chybpvr3285m"
+        "https://bzzhr.to/b1ek39kf8rtg"
       ],
-      "version": "Build 26008035",
+      "version": "Build 27338401",
       "provider": "SteamRIP"
     },
     {
@@ -14914,15 +15035,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Road to Vostok Free Download (v0.1.1.3)",
-      "size": "2.8 GB",
-      "uploadDate": "2026-05-09T21:15:19+00:00",
-      "url": "https://gofile.io/d/NImajR",
+      "title": "Road to Vostok Free Download",
+      "size": "3.3 GB",
+      "uploadDate": "2026-12-18T00:19:50+00:00",
+      "url": "https://bzzhr.to/25b125o3ohb8",
       "uris": [
-        "https://gofile.io/d/NImajR",
-        "https://megadb.net/0ddrcgvlwsww"
+        "https://bzzhr.to/25b125o3ohb8"
       ],
-      "version": "v0.1.1.3",
+      "version": "Build 26332724",
       "provider": "SteamRIP"
     },
     {
@@ -30376,14 +30496,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Factorio Free Download",
-      "size": "1.6 GB",
-      "uploadDate": "2026-12-17T21:52:32+00:00",
-      "url": "https://bzzhr.to/yuzp53l6wk9j",
+      "title": "Factorio Free Download (v2.1.25)",
+      "size": "4.41 GB",
+      "uploadDate": "2026-12-17T23:56:20+00:00",
+      "url": "https://gofile.io/d/3wUSYebH",
       "uris": [
-        "https://bzzhr.to/yuzp53l6wk9j"
+        "https://gofile.io/d/3wUSYebH",
+        "https://bzzhr.to/641ow80c8lls"
       ],
-      "version": "Build 26700955",
+      "version": "v2.1.25 (95510)",
       "provider": "SteamRIP"
     },
     {
