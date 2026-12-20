@@ -1,7 +1,18 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-19T21:16:02+00:00",
+  "last_updated": "2026-12-20T04:55:42+00:00",
   "games": [
+    {
+      "title": "Mad Father Free Download",
+      "size": "189.4 MB",
+      "uploadDate": "2026-12-19T23:33:31+00:00",
+      "url": "https://bzzhr.to/mnkwp5i6vxrv",
+      "uris": [
+        "https://bzzhr.to/mnkwp5i6vxrv"
+      ],
+      "version": "Build 10608374",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Tokyo Xanadu eX+ Free Download",
       "size": "5.7 GB",
@@ -48,11 +59,11 @@
     },
     {
       "title": "just volleyball Free Download",
-      "size": "264 MB",
-      "uploadDate": "2026-12-19T18:17:52+00:00",
-      "url": "https://bzzhr.to/61l980mhd0fe",
+      "size": "272 MB",
+      "uploadDate": "2026-12-20T02:18:08+00:00",
+      "url": "https://bzzhr.to/vayrdkqyu3lx",
       "uris": [
-        "https://bzzhr.to/61l980mhd0fe"
+        "https://bzzhr.to/vayrdkqyu3lx"
       ],
       "version": "Build 27531346",
       "provider": "SteamRIP"
@@ -191,11 +202,11 @@
     },
     {
       "title": "Drawquarium Free Download",
-      "size": "397.5 MB",
-      "uploadDate": "2026-12-17T22:25:48+00:00",
-      "url": "https://bzzhr.to/s05sw7veep9w",
+      "size": "398.4 MB",
+      "uploadDate": "2026-12-20T02:13:51+00:00",
+      "url": "https://bzzhr.to/ml6m4xqpb3xl",
       "uris": [
-        "https://bzzhr.to/s05sw7veep9w"
+        "https://bzzhr.to/ml6m4xqpb3xl"
       ],
       "version": "Build 27481367",
       "provider": "SteamRIP"
@@ -315,11 +326,12 @@
     {
       "title": "Grand Theft Auto VI / GTA 6 Free Download (v1.0.2.1)",
       "size": "194 GB",
-      "uploadDate": "2026-12-18T21:29:57+00:00",
+      "uploadDate": "2026-12-20T01:31:49+00:00",
       "url": "https://bzzhr.to/tm6zkbbzs45n",
       "uris": [
         "https://bzzhr.to/tm6zkbbzs45n",
-        "https://gofile.io/d/Bu91iTlt"
+        "https://gofile.io/d/Bu91iTlt",
+        "https://transfer.it/t/4N7K1Mx0AQyb"
       ],
       "version": "v1.0.2.1",
       "provider": "SteamRIP"
