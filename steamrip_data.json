@@ -1,7 +1,18 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-20T04:55:42+00:00",
+  "last_updated": "2026-12-20T12:07:04+00:00",
   "games": [
+    {
+      "title": "HOPE 01 Free Download",
+      "size": "89.6 MB",
+      "uploadDate": "2026-12-20T08:55:52+00:00",
+      "url": "https://bzzhr.to/gjhgbb7fgs80",
+      "uris": [
+        "https://bzzhr.to/gjhgbb7fgs80"
+      ],
+      "version": "Build 26667525",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Mad Father Free Download",
       "size": "189.4 MB",
@@ -830,14 +841,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Winx Club – Moonlight Quest Free Download",
-      "size": "3.1 GB",
-      "uploadDate": "2026-12-05T07:35:28+00:00",
-      "url": "https://bzzhr.to/27hwre07xkdj",
+      "title": "Winx Club – Moonlight Quest Free Download (v1.0.6.12)",
+      "size": "2.55 GB",
+      "uploadDate": "2026-12-20T11:27:00+00:00",
+      "url": "https://megadb.net/a6f187afee42bb98",
       "uris": [
-        "https://bzzhr.to/27hwre07xkdj"
+        "https://megadb.net/a6f187afee42bb98",
+        "https://bzzhr.to/0sk3usww04wp"
       ],
-      "version": "Build 27148797",
+      "version": "v1.0.6.12 (Build 27513499)",
       "provider": "SteamRIP"
     },
     {
@@ -33390,16 +33402,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Lossless Scaling Free Download (v3.2.2)",
-      "size": "100 MB",
-      "uploadDate": "2026-08-29T17:44:44+00:00",
-      "url": "https://megadb.net/qzl0wlxxkluj",
+      "title": "Lossless Scaling Free Download (v3.3)",
+      "size": "98.5 MB",
+      "uploadDate": "2026-12-20T11:00:56+00:00",
+      "url": "https://megadb.net/68a0187ba6113cae",
       "uris": [
-        "https://megadb.net/qzl0wlxxkluj",
-        "https://bzzhr.to/1i6jb5nqjlg7",
-        "https://fileditchfiles.st/balpha11/0f6f3d1c221dcc02f4ee/Lossless-Scaling-SteamRIP.com.rar"
+        "https://megadb.net/68a0187ba6113cae",
+        "https://bzzhr.to/yuw2t6nnv9i6"
       ],
-      "version": "v3.2.2",
+      "version": "v3.3 (Build 27515791)",
       "provider": "SteamRIP"
     },
     {
