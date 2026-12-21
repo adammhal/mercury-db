@@ -1,7 +1,19 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-20T21:33:46+00:00",
+  "last_updated": "2026-12-21T05:30:48+00:00",
   "games": [
+    {
+      "title": "ACE COMBAT 8: WINGS OF THEVE Free Download",
+      "size": "121.1 GB",
+      "uploadDate": "2026-12-20T22:01:52+00:00",
+      "url": "https://gofile.io/d/ZBh3naZG",
+      "uris": [
+        "https://gofile.io/d/ZBh3naZG",
+        "https://bzzhr.to/nbd3j83kbxmd"
+      ],
+      "version": "Build 26581806",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Drink the Ocean Free Download",
       "size": "161.7 MB",
