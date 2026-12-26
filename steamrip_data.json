@@ -1,7 +1,18 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-26T05:48:37+00:00",
+  "last_updated": "2026-12-26T21:46:58+00:00",
   "games": [
+    {
+      "title": "Bunnyrama Free Download",
+      "size": "81.7 MB",
+      "uploadDate": "2026-12-26T17:55:45+00:00",
+      "url": "https://bzzhr.to/blovnkdot0sw",
+      "uris": [
+        "https://bzzhr.to/blovnkdot0sw"
+      ],
+      "version": "Build 3909793",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Ant Mill Inc Free Download",
       "size": "620 MB",
@@ -1885,14 +1896,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Queen’s Domain Free Download (v1.01.08)",
-      "size": "854 MB",
-      "uploadDate": "2026-12-15T12:38:20+00:00",
-      "url": "https://megadb.net/e4ba038ca4ddf66f",
+      "title": "Queen’s Domain Free Download",
+      "size": "971.1 MB",
+      "uploadDate": "2026-12-26T18:13:04+00:00",
+      "url": "https://bzzhr.to/56nabk1vlp72",
       "uris": [
-        "https://megadb.net/e4ba038ca4ddf66f"
+        "https://bzzhr.to/56nabk1vlp72"
       ],
-      "version": "v1.01.08",
+      "version": "Build 27403092",
       "provider": "SteamRIP"
     },
     {
@@ -21661,14 +21672,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "No, I’m not a Human Free Download (v1.4.10)",
-      "size": "1.8 GB",
-      "uploadDate": "2026-12-22T15:39:56+00:00",
-      "url": "https://megadb.net/5444068a9f09e6aa",
+      "title": "No, I’m not a Human Free Download",
+      "size": "1 GB",
+      "uploadDate": "2026-12-26T14:38:36+00:00",
+      "url": "https://bzzhr.to/enm8uo6np21q",
       "uris": [
-        "https://megadb.net/5444068a9f09e6aa"
+        "https://bzzhr.to/enm8uo6np21q"
       ],
-      "version": "v1.4.10 (Build 27544934)",
+      "version": "Build 27624930",
       "provider": "SteamRIP"
     },
     {
