@@ -1,6 +1,6 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-26T21:46:58+00:00",
+  "last_updated": "2026-12-27T13:08:57+00:00",
   "games": [
     {
       "title": "Bunnyrama Free Download",
@@ -16891,15 +16891,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "MyVoiceZoo Free Download (Build 21141231)",
-      "size": "85 MB",
-      "uploadDate": "2026-04-11T01:58:13+00:00",
-      "url": "https://megadb.net/564fdcirhllf",
+      "title": "MyVoiceZoo Free Download",
+      "size": "102.6 MB",
+      "uploadDate": "2026-12-27T12:15:40+00:00",
+      "url": "https://bzzhr.to/9785718ev212",
       "uris": [
-        "https://megadb.net/564fdcirhllf",
-        "https://fileditchfiles.me/file.php?f=/alpha1/e5b6a3bfd48badd31fa5/MyVoiceZoo-SteamRIP.com.rar"
+        "https://bzzhr.to/9785718ev212"
       ],
-      "version": "Build 21141231",
+      "version": "Build 22394969",
       "provider": "SteamRIP"
     },
     {
