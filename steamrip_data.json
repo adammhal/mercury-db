@@ -1,7 +1,51 @@
 {
   "name": "SteamRIP Index",
-  "last_updated": "2026-12-29T14:59:02+00:00",
+  "last_updated": "2026-12-29T23:33:22+00:00",
   "games": [
+    {
+      "title": "How to Hunt Free Download",
+      "size": "236.1 MB",
+      "uploadDate": "2026-12-29T20:11:57+00:00",
+      "url": "https://bzzhr.to/dplgmpr51wv4",
+      "uris": [
+        "https://bzzhr.to/dplgmpr51wv4"
+      ],
+      "version": "Build 27135476",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Driving Is Hard Free Download",
+      "size": "1.4 GB",
+      "uploadDate": "2026-12-29T19:37:15+00:00",
+      "url": "https://bzzhr.to/sign210mbij3",
+      "uris": [
+        "https://bzzhr.to/sign210mbij3"
+      ],
+      "version": "Build 18025178",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Grape Stomper Free Download",
+      "size": "446.3 MB",
+      "uploadDate": "2026-12-29T18:23:22+00:00",
+      "url": "https://bzzhr.to/z64ek8ml94zs",
+      "uris": [
+        "https://bzzhr.to/z64ek8ml94zs"
+      ],
+      "version": "Build 27737394",
+      "provider": "SteamRIP"
+    },
+    {
+      "title": "Tower Factory Free Download",
+      "size": "251 MB",
+      "uploadDate": "2026-12-29T17:51:30+00:00",
+      "url": "https://bzzhr.to/twp9eob3pkdh",
+      "uris": [
+        "https://bzzhr.to/twp9eob3pkdh"
+      ],
+      "version": "Build 27453185",
+      "provider": "SteamRIP"
+    },
     {
       "title": "Muri: Wildwoods Free Download",
       "size": "1.5 GB",
@@ -392,11 +436,11 @@
     },
     {
       "title": "Mayday Airways Free Download",
-      "size": "194.9 MB",
-      "uploadDate": "2026-12-23T16:27:29+00:00",
-      "url": "https://bzzhr.to/33nkc88u87wr",
+      "size": "194.3 MB",
+      "uploadDate": "2026-12-29T19:58:11+00:00",
+      "url": "https://bzzhr.to/9mzt9f5pmxzt",
       "uris": [
-        "https://bzzhr.to/33nkc88u87wr"
+        "https://bzzhr.to/9mzt9f5pmxzt"
       ],
       "version": "Build 27206478",
       "provider": "SteamRIP"
@@ -1497,14 +1541,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Aviassembly Free Download (Build 26619158)",
-      "size": "141 MB",
-      "uploadDate": "2026-11-15T02:45:42+00:00",
-      "url": "https://megadb.net/68e46cd63392aaae",
+      "title": "Aviassembly Free Download",
+      "size": "147.9 MB",
+      "uploadDate": "2026-12-29T18:14:02+00:00",
+      "url": "https://bzzhr.to/6y8i4vtn9b8d",
       "uris": [
-        "https://megadb.net/68e46cd63392aaae"
+        "https://bzzhr.to/6y8i4vtn9b8d"
       ],
-      "version": "Build 26619158",
+      "version": "Build 27480188",
       "provider": "SteamRIP"
     },
     {
@@ -37099,14 +37143,14 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Tiny Rogues Free Download (v0.2.5)",
-      "size": "463 MB",
-      "uploadDate": "2024-09-04T19:15:01+00:00",
-      "url": "https://megadb.net/sif6hkxx29sb",
+      "title": "Tiny Rogues Free Download",
+      "size": "465 MB",
+      "uploadDate": "2026-12-29T20:15:24+00:00",
+      "url": "https://bzzhr.to/imc7y5slmury",
       "uris": [
-        "https://megadb.net/sif6hkxx29sb"
+        "https://bzzhr.to/imc7y5slmury"
       ],
-      "version": "v0.2.5",
+      "version": "Build 20241007",
       "provider": "SteamRIP"
     },
     {
@@ -41061,15 +41105,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Warhammer 40,000: Boltgun Free Download (v1.18)",
-      "size": "4.5 GB",
-      "uploadDate": "2026-01-02T20:58:34+00:00",
-      "url": "https://megadb.net/8w8zjudvdfwf",
+      "title": "Warhammer 40,000: Boltgun Free Download (v1.22)",
+      "size": "5.99 GB",
+      "uploadDate": "2026-12-29T17:18:01+00:00",
+      "url": "https://gofile.io/d/3f1SFoOi",
       "uris": [
-        "https://megadb.net/8w8zjudvdfwf",
-        "https://bzzhr.to/bh6idq9j61sv"
+        "https://gofile.io/d/3f1SFoOi",
+        "https://bzzhr.to/zsbez1igr8ig"
       ],
-      "version": "v1.18.41193.510",
+      "version": "v1.22.68871.33 (Build 14893097)",
       "provider": "SteamRIP"
     },
     {
@@ -51903,14 +51947,15 @@
       "provider": "SteamRIP"
     },
     {
-      "title": "Bendy and the Ink Machine Free Download (v2.1.0)",
-      "size": "1.29 GB",
-      "uploadDate": "2026-08-28T17:13:03+00:00",
-      "url": "https://megadb.net/bdeb645c155b063f",
+      "title": "Bendy and the Ink Machine Free Download (v2.1.1)",
+      "size": "1 GB",
+      "uploadDate": "2026-12-29T16:31:10+00:00",
+      "url": "https://megadb.net/674b2f38b89e7825",
       "uris": [
-        "https://megadb.net/bdeb645c155b063f"
+        "https://megadb.net/674b2f38b89e7825",
+        "https://bzzhr.to/xpejalhuppf2"
       ],
-      "version": "v2.1.0 Complete Edition",
+      "version": "v2.1.1 (Build 26299341)",
       "provider": "SteamRIP"
     },
     {
